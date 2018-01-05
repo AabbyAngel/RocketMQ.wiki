@@ -68,7 +68,10 @@ RocketMQ通过轮询所有队列的方式来确定消息被发送到哪一个队
         `return mqs.get(index);`
     `}`
 `}, orderId);`
+
 在获取到路由信息以后，会根据MessageQueueSelector实现的算法来选择一个队列，同一个OrderId获取到的肯定是同一个队列。
+***
+
 
 `private SendResult send()  {`
     `// 获取topic路由信息`
